@@ -13,14 +13,14 @@ Scripts needed for controlling the Tello quadcopter:
 
 Scripts needed for gathering data from range and bearing sensor:
 
-```tof_ranger.py```
+```tof_ranger.py``` : Gathering Data from Range and Bearing via I2C
 
-```rel_pos_system.py```
+```rel_pos_system.py``` : Library File for I2C Commands
 
 Script needed for Kalman-based estimations in swarms setting:
 
-```ekf_emb.py```
+```ekf_emb.py``` : GNN and EKF Implementation for State Estimation of Neighboring Robots
 
 Script for moving robots using the Predictive Search Model, including simulation and quadcopter experiment parameters:
 
-```predictive_flocking.py```
+```predictive_flocking.py``` : Predictive Search Model for Guiding Robot Swarm in the Presence of Obstacles and Faulty Robots
