@@ -1,0 +1,10 @@
+<launch>
+    <node pkg="telloz" name="tello_commander" type="tello_commander.py"/>
+	<node pkg="telloz" name="telloz_driver" type="telloz_driver.py"/>
+    <node pkg="telloz" name="tof_ranger" type="tof_ranger.py"/>
+    <!-- <node pkg="telloz" name="pose_controller" type="pose_controller.py"/> -->
+    <node pkg="telloz" name="ekf" type="ekf_stonesoup.py"/>
+    <node pkg="telloz" name="flocking" type="self_org_flocking.py"/>
+    <!-- <node pkg="telloz" name="ekf" type="ekf_emb.py"/> -->
+
+</launch>
