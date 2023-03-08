@@ -1,3 +1,3 @@
-# Predictive_flocking_in_the_presence_of_faulty_robots
+# Onboard Predictive Flocking of Quadcopter Swarm in the Presence of Obstacles and Faulty Robots
 
-All predictive flocking codes will be here.
+All the scripts will be provided here.
