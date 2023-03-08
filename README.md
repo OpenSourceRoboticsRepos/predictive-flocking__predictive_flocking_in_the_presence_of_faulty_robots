@@ -1,6 +1,10 @@
 # Onboard Predictive Flocking of Quadcopter Swarm in the Presence of Obstacles and Faulty Robots
 
 
+
+![(a) Predictive flocking of a swarm of micro quadcopters flying indoors among obstacles. (b) Picture of a swarm of 5 quadrotors where 2 of them get immobilized, encircled by red dashed circles. (c) Close-up picture of a quadcopter equipped with a time-of-flight (ToF) based range and bearing sensor.](entrance_last.pdf)
+
+
 The Python scripts used for the simulation and quadcopter experiments are located in ```src``` folder.
 
 Scripts needed for controlling the Tello quadcopter:
