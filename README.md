@@ -24,3 +24,5 @@ Script needed for Kalman-based estimations in swarms setting:
 Script for moving robots using the Predictive Search Model, including simulation and quadcopter experiment parameters:
 
 ```predictive_flocking.py``` : Predictive Search Model for Guiding Robot Swarm in the Presence of Obstacles and Faulty Robots
+
+[Videos of the simulation and quadcopter experiments are available here.](https://www.youtube.com/playlist?list=PLY04vZs6xGr8U5Y8KWMD056ZRjaUVMh63)
